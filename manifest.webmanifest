@@ -1,0 +1,25 @@
+{
+  "name": "Pabrik Prompt",
+  "short_name": "Pabrik Prompt",
+  "description": "Ubah ide sederhana jadi prompt lengkap untuk AI image generator.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "id": "/pabrik-prompt/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F4FD",
+  "theme_color": "#4F46E5",
+  "categories": ["productivity", "graphics"],
+  "icons": [
+    { "src": "./assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "./assets/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Buat prompt", "url": "./#/" },
+    { "name": "Riwayat", "url": "./#/riwayat" }
+  ]
+}
